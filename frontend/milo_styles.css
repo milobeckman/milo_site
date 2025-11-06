@@ -405,6 +405,10 @@ main {
         gap: 2rem;
     }
 
+    .text-section {
+        width: 100%;
+    }
+
     .translations {
         grid-template-columns: repeat(2, 1fr);
         gap: 1rem;
