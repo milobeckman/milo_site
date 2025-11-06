@@ -107,7 +107,9 @@ main {
 
 
     .book-layout {
+        display: grid;
         grid-template-columns: 1fr 2fr;
+        gap: 3rem;
     }
 
     .about-content .image-section img {
@@ -184,7 +186,7 @@ main {
 
 .translations {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(2, 1fr);
     gap: 1.5rem;
     margin-bottom: 3rem;
 }
@@ -403,6 +405,14 @@ main {
     .content-wrapper {
         grid-template-columns: 1fr;
         gap: 2rem;
+    }
+
+    .text-section {
+        width: 100%;
+    }
+
+    .book-layout {
+        grid-template-columns: 1fr;
     }
 
     .translations {
