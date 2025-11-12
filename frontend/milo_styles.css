@@ -5,8 +5,8 @@
 }
 
 body {
-    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
-    line-height: 1.6;
+    font-family: 'Proxima Nova', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+    line-height: 1.4;
     color: #333;
     background: #fff;
     display: grid;
@@ -121,7 +121,8 @@ main {
 }
 
 .text-section {
-    font-size: 0.95rem;
+    width: 70%;
+    font-size: 0.9rem;
     line-height: 1.7;
 }
 
@@ -136,25 +137,34 @@ main {
 }
 
 .book-header h2 {
-    font-size: 1.8rem;
+    font-size: 1.4rem;
     font-weight: 600;
-    margin-bottom: 0.5rem;
+    margin-bottom: -0.4rem;
 }
 
-.book-header .subtitle {
+.book-header .subtitle,
+.image-section .translation-tag {
     color: #666;
     font-style: italic;
+    margin-bottom: 1.4rem;
+}
+
+.image-section .translation-tag {
+    margin-top: -1rem;
     margin-bottom: 1rem;
+    font-size: 0.9rem;
+    text-align: center;
 }
 
 .book-links {
     display: flex;
     gap: 1rem;
-    margin-bottom: 2rem;
+    margin-bottom: 1.4rem;
 }
 
 .book-links a {
     color: #333;
+    font-weight: 600;
     text-decoration: none;
     transition: color 0.2s ease;
 }
@@ -204,7 +214,7 @@ main {
 .review .attribution {
     font-style: normal;
     color: #666;
-    font-size: 0.9rem;
+    font-size: 0.8rem;
 }
 
 /* Writing Page Styles */
@@ -228,8 +238,10 @@ main {
 .writing-section h2,
 .interviews-section h2,
 .more-section h2 {
-    font-size: 1.5rem;
-    font-weight: 600;
+    font-size: 1rem;
+    font-weight: 400;
+    font-size: 0.9rem;
+    color: #555;
     grid-column: 1;
     text-align: right;
     padding-right: 2rem;
@@ -240,20 +252,26 @@ main {
 .more-section ul {
     list-style: none;
     grid-column: 2;
+    font-size: 0.9rem;
 }
 
-.writing-section li {
-    margin-bottom: 0.5rem;
-}
-
-.writing-section a {
+.writing-section a,
+.interviews-section a,
+.more-section a {
     color: #333;
+    font-weight: 600;
     text-decoration: none;
     transition: color 0.2s ease;
 }
 
-.writing-section a:hover {
-    color: #888;
+.writing-section a:hover,
+.interviews-section a:hover,
+.more-section a:hover {
+    color: #999;
+}
+
+.writing-section li {
+    margin-bottom: 0.5rem;
 }
 
 /* Interviews Page Styles */
@@ -262,8 +280,6 @@ main {
 }
 
 .interviews-section h2 {
-    font-size: 1.5rem;
-    font-weight: 600;
     margin-bottom: 1rem;
 }
 
@@ -273,17 +289,7 @@ main {
 
 .interviews-section li {
     margin-bottom: 0.5rem;
-    line-height: 1.6;
-}
-
-.interviews-section a {
-    color: #333;
-    text-decoration: none;
-    transition: color 0.2s ease;
-}
-
-.interviews-section a:hover {
-    color: #888;
+    line-height: 1.4;
 }
 
 /* More Stuff Page Styles */
@@ -292,8 +298,6 @@ main {
 }
 
 .more-section h2 {
-    font-size: 1.5rem;
-    font-weight: 600;
     margin-bottom: 1rem;
 }
 
@@ -401,6 +405,10 @@ main {
         gap: 2rem;
     }
 
+    .text-section {
+        width: 100%;
+    }
+
     .translations {
         grid-template-columns: repeat(2, 1fr);
         gap: 1rem;
@@ -426,6 +434,7 @@ main {
 
 @media (max-width: 480px) {
     nav h1 {
+        font-weight: 900;
         font-size: 1.5rem;
     }
 
