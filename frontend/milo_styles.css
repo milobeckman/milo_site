@@ -158,8 +158,10 @@ main {
 
 .book-links {
     display: flex;
-    gap: 1rem;
+    flex-wrap: wrap;
+    gap: 0.5rem 1rem;
     margin-bottom: 1.4rem;
+    align-items: center;
 }
 
 .book-links a {
@@ -167,10 +169,15 @@ main {
     font-weight: 600;
     text-decoration: none;
     transition: color 0.2s ease;
+    white-space: nowrap;
 }
 
 .book-links a:hover {
     color: #888;
+}
+
+.book-links span {
+    white-space: nowrap;
 }
 
 .book-description {
