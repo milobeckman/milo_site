@@ -281,6 +281,10 @@ main {
     margin-bottom: 0.5rem;
 }
 
+.writing-section h2 {
+    margin-bottom: 1rem;
+}
+
 /* Interviews Page Styles */
 .interviews-section {
     margin-bottom: 3rem;
@@ -400,6 +404,16 @@ main {
 
     .hamburger {
         display: block;
+    }
+
+    nav h1 {
+        margin-bottom: 0;
+    }
+
+    nav h1 a {
+        display: inline-block;
+        max-width: 140px;
+        line-height: 1.2;
     }
 
     main {
